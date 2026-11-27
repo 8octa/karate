@@ -10,8 +10,9 @@ export default function About() {
             “Artele marțiale nu înseamnă violență, ci disciplină.”
           </p>
           <p className="text-muted leading-relaxed">
-            Cu peste 30 de ani de experiență ca antrenor, ne concentrăm pe
-            tradiție, respect, stăpânirea corpului și a minții.
+            Cu peste 30 de ani de experiență ca antrenor, oferim fiecărui
+            practicant antrenament de arte marțiale axat pe tradiție, respect,
+            stăpânirea corpului și a minții.
           </p>
         </div>
 

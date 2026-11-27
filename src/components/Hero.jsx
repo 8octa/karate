@@ -6,10 +6,10 @@ export default function Hero() {
     >
       <div className="max-w-6xl mx-auto p-6 space-y-6 bg-dark/50">
         <p className="text-sm md:text-muted max-w-xl uppercase text-text/60 font-bold">
-          Cursuri de arte marțiale în Moreni pentru copii și adulți
+          Antrenament de arte marțiale în Moreni pentru copii și adulți
         </p>
         <h1 className="font-[Karate] text-4xl font-bold uppercase tracking-widest">
-          Traditie. Disciplina. Maiestrie.
+          Antrenament Karate, Wing Chun și Wushu
         </h1>
 
         <p className="text-muted max-w-xl">

@@ -16,7 +16,7 @@ export default function Styles() {
     <section id="styles" className="py-24 border-t border-border">
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-3xl uppercase tracking-widest mb-12">
-          Stiluri de arte marțiale practicate
+          Stiluri pentru antrenament de arte marțiale
         </h2>
 
         <div className="grid md:grid-cols-2 gap-8">
